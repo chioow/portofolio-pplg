@@ -29,6 +29,7 @@ const EN = {
   '.navbar__menu a:nth-child(1)': 'Projects',
   '.navbar__menu a:nth-child(2)': 'Contact',
   '.navbar__menu a:nth-child(3)': 'About Me',
+  '.navbar__menu a:nth-child(4)': 'Achievements',
 
   '.hero__sapaan': 'Hello, I am',
   '.hero__peran': 'RPL Student | Gamer',
@@ -43,7 +44,7 @@ const EN = {
   '.tentang p:nth-of-type(2)': 'My name is Muhammad Ibad Alhamdi. I have been interested in the IT world since junior high school.',
   '.tentang p:nth-of-type(3)': 'Besides coding, I also enjoy games and reading fiction, two things that are closely related to the logical and creative thinking I need in programming.',
   '.biodata li:nth-child(1)': '<strong>Name:</strong> Muhammad Ibad Alhamdi',
-  '.biodata li:nth-child(2)': '<strong>Major:</strong> RPL',
+  '.biodata li:nth-child(2)': '<strong>Major:</strong> Software Engineering',
   '.biodata li:nth-child(3)': '<strong>School:</strong> SMK Krian 1 Sidoarjo',
   '.biodata li:nth-child(4)': '<strong>Interests:</strong> Games, coding, and fiction',
 
@@ -55,6 +56,8 @@ const EN = {
   '#keahlian .kartu:nth-child(3) p': 'Created a logo using text only, with no other elements allowed.',
   '#keahlian .kartu:nth-child(4) p': 'Built an Excel program for processing sales report data.',
   '#keahlian .kartu:nth-child(5) p': 'Built a simple Java cashier system that calculates items, the total price, and gives a discount for members.',
+
+  '#prestasi .prestasi-teks': 'Achievements',
 
   '#kontak .seksi__label': 'Get in Touch',
   '#kontak .seksi__judul': 'Contact <span>Me</span>',
@@ -114,3 +117,14 @@ function ketik() {
   }
 }
 ketik();
+
+// tombol buka/tutup prestasi
+const tombolPrestasi = document.getElementById('tombol-prestasi');
+const isiPrestasi = document.getElementById('prestasi-isi');
+if (tombolPrestasi && isiPrestasi) {
+  tombolPrestasi.addEventListener('click', () => {
+    const buka = tombolPrestasi.getAttribute('aria-expanded') !== 'true';
+    tombolPrestasi.setAttribute('aria-expanded', String(buka));
+    isiPrestasi.hidden = !buka;
+  });
+    }
