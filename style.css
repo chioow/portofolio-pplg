@@ -363,10 +363,10 @@ img { max-width: 100%; display: block; }
 .kontak__daftar span { margin-right: 0.4rem; }
 /* Tambahan untuk ikon kontak GitHub */
 .kontak__daftar li {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  margin-bottom: 10px;
+display: flex;
+align-items: center;
+gap: 10px;
+margin-bottom: 10px;
 }
 
 /* ===== FOOTER ===== */
