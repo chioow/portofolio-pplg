@@ -361,6 +361,13 @@ img { max-width: 100%; display: block; }
 .kontak__daftar { margin-bottom: 1.5rem; }
 .kontak__daftar li { padding: 0.25rem 0; }
 .kontak__daftar span { margin-right: 0.4rem; }
+/* Tambahan untuk ikon kontak GitHub */
+.kontak__daftar li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
 
 /* ===== FOOTER ===== */
 .footer {
